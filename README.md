@@ -1,2 +1,5 @@
 # 100-days-of-devops
 My hands-on notes and solutions for KodeKloud's 100 Days of DevOps challenge.
+| Day | Topic | Notes |
+|-----|-------|-------|
+| 1 | Linux user with non-interactive shell | [day-01](day-01/README.md) |
