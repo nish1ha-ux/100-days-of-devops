@@ -7,3 +7,5 @@ My hands-on notes and solutions for KodeKloud's 100 Days of DevOps challenge.
 | 3 | Secure root SSH access | [day-03](day-03/README.md) |
 | 4 | Script execution permissions | [day-04](day-04/README.md) |
 | 5 | SELinux installation and configuration | [day-05](day-05/README.md) |
+| 6 | Create a cron job | [day-06](day-06/README.md) |
+| 7 | Linux SSH authentication | [day-07](day-07/README.md) |
