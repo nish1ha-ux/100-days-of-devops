@@ -42,7 +42,7 @@ This repository records my solutions and notes for KodeKloud’s 100 Days of Dev
 
 ![Progress](https://img.shields.io/badge/Progress-6%25-2ea44f?style=for-the-badge)
 
-**6 of 100 days completed**
+**8 of 100 days completed**
 
 ## 🧩 Learning Modules
 
@@ -64,6 +64,7 @@ My hands-on notes and solutions for KodeKloud's 100 Days of DevOps challenge.
 | 5 | SELinux installation and configuration | [day-05](day-05/README.md) |
 | 6 | Create a cron job | [day-06](day-06/README.md) |
 | 7 | Linux SSH authentication | [day-07](day-07/README.md) |
+| 8 | Install Ansible | [day-08](day-08/README.md) |
 
 ## 🛠️ Technologies Used So Far
 
